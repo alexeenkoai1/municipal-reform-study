@@ -179,3 +179,5 @@ html{scroll-padding-top:185px}.title-row{height:112px;gap:10px;padding:8px 10px;
 }
 @media(max-width:800px){#flashcards #card-shuffle{top:var(--card-shuffle-top,65px)}}
 @media(min-width:801px){.sidebar .mobile-home-link{display:none}}
+.copy-mobile-icon .icon-check{display:none}
+@media(max-width:800px){.copy-mobile-icon{display:grid;place-items:center}.copy-mobile-icon .icon-copy{display:block}.link-action.copied .icon-copy{display:none}.link-action.copied .icon-check{display:block}}
